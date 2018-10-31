@@ -1,3 +1,5 @@
+# Usage summary
+
 # ATMEGA 238 Timer register summary
 To set up a periodic timer, you need to program the appropriate control registers to set up for CTC mode and select the appropriate prescaler.  
 
